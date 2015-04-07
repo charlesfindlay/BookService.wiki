@@ -1,0 +1,1 @@
+the seed method adds the initial data. The seed is contained within the Configuration class. You protect yourself from duplicating records by using the Addorupdate command which turns the seeding process into an upsert style process.
